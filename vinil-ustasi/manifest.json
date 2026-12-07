@@ -3,10 +3,32 @@
   "packs": [
     {
       "id": "paket_01",
-      "version": 2,
-      "format": 1,
+      "version": 2.0,
+      "format": 1.0,
       "files": {
         "pack.json": "14ab0bb0f9ecb78c7ddb9a047dc429c78fccee04b2de0659bc11258fe29981af"
+      }
+    },
+    {
+      "id": "paket_02",
+      "version": 1.0,
+      "format": 1.0,
+      "files": {
+        "kis_cay.png": "7495343e5d7c83cd11754fb551171b17560f337640d22d7b62657985a619f9d5",
+        "cover_event_kis_cay.png": "c7e958e66dd73d6551e675172b422346e6beb5bcbc991394cdc68d80baf17086",
+        "bed_knit.png": "d64d2402096a66d5943c1aa2b391cd7ac9ff300881f6346e526a42fbb4bea6f5",
+        "pack.json": "f528f22d45aadcd6d61e62d441a15a803d3f6e604abdd76a6efd23c6924de44d"
+      }
+    },
+    {
+      "id": "paket_03",
+      "version": 1,
+      "format": 1,
+      "files": {
+        "ramazan_2027.png": "6936273355652435a845d9415a8e93e537f1530d6a3ccd6a4bc9bcf1e158f69a",
+        "cover_event_ramazan_2027.png": "32f469788f00ea78a1024aaa82a080c044ec43d8296e6784caca89a4439ef562",
+        "lamp_fener.png": "e3be618c92bd7950a3dbdafb5bfd78083705d6f1a0e4e268a263513cf57a94bd",
+        "pack.json": "266d3f289cdb1af45d40e4cbf798d2e5a13b50beaa39922324baf26ef278baea"
       }
     }
   ],
